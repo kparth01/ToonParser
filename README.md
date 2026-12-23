@@ -22,6 +22,42 @@ https://toonformat.dev/guide/getting-started.html
     - Uses Collection framework.
     - No transitive dependencies on JSON based libraries like (like Jackson & GSON).
 
+# Installation
+
+The library is published through [JitPack](https://jitpack.io/#kparth01/ToonParser).
+
+Maven: add the JitPack repository and the dependency to your `pom.xml`.
+
+```xml
+<repositories>
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
+
+<dependency>
+    <groupId>com.github.kparth01</groupId>
+    <artifactId>ToonParser</artifactId>
+    <version>release-1.0</version>
+</dependency>
+```
+
+Gradle:
+
+```groovy
+repositories {
+    mavenCentral()
+    maven { url 'https://jitpack.io' }
+}
+
+dependencies {
+    implementation 'com.github.kparth01:ToonParser:release-1.0'
+}
+```
+
+Requires Java 17 or later.
+
 # How to use the API:
 
 - Below is the code sample code to invoke `ToonParser` library by passing a jsonObject to `toon.parse` method which 
