@@ -1,4 +1,4 @@
-package com.atechjoint.toon.utils;
+package com.toonparser.utils;
 
 public interface IConstants {
 

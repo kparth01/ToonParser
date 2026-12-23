@@ -1,8 +1,8 @@
-package com.atechjoint.toon.parser;
+package com.toonparser.parser;
 
-import com.atechjoint.toon.model.ParseContext;
-import com.atechjoint.toon.utils.IConstants;
-import com.atechjoint.toon.utils.Utils;
+import com.toonparser.model.ParseContext;
+import com.toonparser.utils.IConstants;
+import com.toonparser.utils.Utils;
 
 import java.util.HashMap;
 import java.util.Map;

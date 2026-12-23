@@ -24,20 +24,36 @@ https://toonformat.dev/guide/getting-started.html
 
 # Installation
 
-Maven:
+The library is published through [JitPack](https://jitpack.io/#kparth01/ToonParser).
+
+Maven: add the JitPack repository and the dependency to your `pom.xml`.
 
 ```xml
+<repositories>
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
+
 <dependency>
-    <groupId>com.atechjoint</groupId>
-    <artifactId>toon-parser</artifactId>
-    <version>1.0</version>
+    <groupId>com.github.kparth01</groupId>
+    <artifactId>ToonParser</artifactId>
+    <version>release-1.0</version>
 </dependency>
 ```
 
 Gradle:
 
 ```groovy
-implementation 'com.atechjoint:toon-parser:1.0'
+repositories {
+    mavenCentral()
+    maven { url 'https://jitpack.io' }
+}
+
+dependencies {
+    implementation 'com.github.kparth01:ToonParser:release-1.0'
+}
 ```
 
 Requires Java 17 or later.
@@ -48,7 +64,7 @@ Requires Java 17 or later.
 return a list of toon String.
 
 ```java
-import com.atechjoint.toon.api.Toon;
+import com.toonparser.api.Toon;
 
 public class Main {
     public static void main(String[] args) {

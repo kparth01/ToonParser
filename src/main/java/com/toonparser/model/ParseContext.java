@@ -1,4 +1,4 @@
-package com.atechjoint.toon.model;
+package com.toonparser.model;
 
 import java.util.ArrayList;
 import java.util.List;
