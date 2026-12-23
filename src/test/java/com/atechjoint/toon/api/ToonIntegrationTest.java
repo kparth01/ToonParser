@@ -1,4 +1,4 @@
-package com.toonparser.api;
+package com.atechjoint.toon.api;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;

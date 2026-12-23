@@ -22,13 +22,33 @@ https://toonformat.dev/guide/getting-started.html
     - Uses Collection framework.
     - No transitive dependencies on JSON based libraries like (like Jackson & GSON).
 
+# Installation
+
+Maven:
+
+```xml
+<dependency>
+    <groupId>com.atechjoint</groupId>
+    <artifactId>toon-parser</artifactId>
+    <version>1.0</version>
+</dependency>
+```
+
+Gradle:
+
+```groovy
+implementation 'com.atechjoint:toon-parser:1.0'
+```
+
+Requires Java 17 or later.
+
 # How to use the API:
 
 - Below is the code sample code to invoke `ToonParser` library by passing a jsonObject to `toon.parse` method which 
 return a list of toon String.
 
 ```java
-import com.toonparser.api.Toon;
+import com.atechjoint.toon.api.Toon;
 
 public class Main {
     public static void main(String[] args) {

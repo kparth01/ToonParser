@@ -1,4 +1,4 @@
-package com.toonparser.utils;
+package com.atechjoint.toon.utils;
 
 import java.util.*;
 

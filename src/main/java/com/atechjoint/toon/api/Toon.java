@@ -1,6 +1,6 @@
-package com.toonparser.api;
+package com.atechjoint.toon.api;
 
-import com.toonparser.parser.ParseEngine;
+import com.atechjoint.toon.parser.ParseEngine;
 
 import java.util.List;
 
