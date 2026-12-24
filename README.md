@@ -1,5 +1,7 @@
 # ToonParser Library (for Token-Oriented Object Notation (TOON))
 
+[![Maven Central](https://img.shields.io/maven-central/v/io.github.kparth01/toonparser.svg?label=Maven%20Central)](https://central.sonatype.com/artifact/io.github.kparth01/toonparser)
+
 ![JsonToToon.png](JsonToToon.png)
 
 # Token-Oriented Object Notation (TOON)
@@ -21,6 +23,64 @@ https://toonformat.dev/guide/getting-started.html
     - Light-weight.
     - Uses Collection framework.
     - No transitive dependencies on JSON based libraries like (like Jackson & GSON).
+
+# Installation
+
+## Maven Central (recommended)
+
+The library is published on [Maven Central](https://central.sonatype.com/artifact/io.github.kparth01/toonparser), so no extra repository is needed.
+
+Maven: add the dependency to your `pom.xml`.
+
+```xml
+<dependency>
+    <groupId>io.github.kparth01</groupId>
+    <artifactId>toonparser</artifactId>
+    <version>1.0</version>
+</dependency>
+```
+
+Gradle:
+
+```groovy
+implementation 'io.github.kparth01:toonparser:1.0'
+```
+
+## JitPack (alternative)
+
+The library is also available through [JitPack](https://jitpack.io/#kparth01/ToonParser).
+
+Maven: add the JitPack repository and the dependency to your `pom.xml`.
+
+```xml
+<repositories>
+    <repository>
+        <id>jitpack.io</id>
+        <url>https://jitpack.io</url>
+    </repository>
+</repositories>
+
+<dependency>
+    <groupId>com.github.kparth01</groupId>
+    <artifactId>ToonParser</artifactId>
+    <version>release-1.0</version>
+</dependency>
+```
+
+Gradle:
+
+```groovy
+repositories {
+    mavenCentral()
+    maven { url 'https://jitpack.io' }
+}
+
+dependencies {
+    implementation 'com.github.kparth01:ToonParser:release-1.0'
+}
+```
+
+Requires Java 17 or later.
 
 # How to use the API:
 
